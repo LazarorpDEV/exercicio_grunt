@@ -1,0 +1,14 @@
+:root {
+  --cor-principal: #3498db;
+  --cor-secundaria: #2ecc71;
+}
+
+body {
+  background-color: var(--cor-principal);
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: var(--cor-secundaria);
+}
