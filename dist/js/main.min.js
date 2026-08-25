@@ -1,0 +1,1 @@
+function saudacao(a){console.log("Olá, "+a+"!")}saudacao("Lázaro");
